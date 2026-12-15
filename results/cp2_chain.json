@@ -75,15 +75,15 @@
     "n_cases": 40,
     "k": 3,
     "n_runs": 120,
-    "pass_at_1": 0.9583,
+    "pass_at_1": 0.975,
     "pass_hat_k": 0.925,
     "pass_hat_k_ci95": [
       0.8014,
       0.9742
     ],
-    "total_cost_vnd": 692.28,
-    "cost_per_solved_vnd": 6.0198,
-    "latency_p50_ms": 1896,
+    "total_cost_vnd": 705.06,
+    "cost_per_solved_vnd": 6.0262,
+    "latency_p50_ms": 1912,
     "latency_p95_ms": 2435,
     "by_kind": {
       "normal": {

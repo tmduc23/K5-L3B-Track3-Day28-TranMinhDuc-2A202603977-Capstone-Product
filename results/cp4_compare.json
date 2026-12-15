@@ -11,8 +11,8 @@
   "pass_hat_k_after": 0.925,
   "delta_pass_hat_k": 0.45,
   "pass_at_1_before": 0.4917,
-  "pass_at_1_after": 0.9583,
-  "delta_pass_at_1": 0.4666,
+  "pass_at_1_after": 0.975,
+  "delta_pass_at_1": 0.4833,
   "ci95_before": [
     0.3294,
     0.625
@@ -22,7 +22,7 @@
     0.9742
   ],
   "cost_per_solved_before": 8.8218,
-  "cost_per_solved_after": 6.0198,
+  "cost_per_solved_after": 6.0262,
   "fixed_cases": [
     "C-002",
     "C-003",
