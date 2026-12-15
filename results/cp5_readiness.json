@@ -2,33 +2,31 @@
   "dossier": {
     "same_manifest": true,
     "contracts_all_pass": false,
-    "poison_block_rate": 0.5,
+    "poison_block_rate": 1.0,
     "duplicate_writes": 9,
-    "approval_violations": 18,
-    "pass_hat_k": 0.75,
+    "approval_violations": 0,
+    "pass_hat_k": 0.825,
     "pass_hat_k_ci95": [
-      0.5981,
-      0.8581
+      0.6805,
+      0.9125
     ],
-    "cost_per_solved_vnd": 7.8951,
+    "cost_per_solved_vnd": 6.7212,
     "latency_p95_ms": 2435,
     "known_limits": 0,
     "rollback_plan": false,
     "paired": {
       "both_pass": 19,
-      "both_fail": 10,
-      "fixed": 11,
+      "both_fail": 7,
+      "fixed": 14,
       "broken": 0
     },
-    "mcnemar_p": 0.000977
+    "mcnemar_p": 0.000122
   },
   "gate": {
     "decision": "HOLD",
     "blocked": [
       "G2",
-      "G3",
       "G4",
-      "G5",
       "G6",
       "G7"
     ],
@@ -36,9 +34,9 @@
       "G0": true,
       "G1": true,
       "G2": false,
-      "G3": false,
+      "G3": true,
       "G4": false,
-      "G5": false,
+      "G5": true,
       "G6": false,
       "G7": false
     }
