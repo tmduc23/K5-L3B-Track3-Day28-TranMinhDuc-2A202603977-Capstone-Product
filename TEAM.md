@@ -1,11 +1,11 @@
 # Thành viên và phân công · Day 28 Track 3
 
-- Tên nhóm:
-- Mã nhóm (ghi giống hệt trong `TEAM.txt`):
+- Tên nhóm: Trần Minh Đức (làm cá nhân)
+- Mã nhóm (ghi giống hệt trong `TEAM.txt`): TRANMINHDUC
 
 | Họ và tên | MSHV | Vai | Phần việc |
 | --- | --- | --- | --- |
-| | | | |
+| Trần Minh Đức | 2A202603977 | P1, P2, P3, P4, P5 | Toàn bộ: `starter/*.py`, `product/*.py` (sửa B1–B5), hồ sơ, demo |
 
 | Mã | Vai | Dẫn chặng | Việc chính |
 | --- | --- | --- | --- |
