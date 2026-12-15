@@ -34,4 +34,4 @@ python run.py all
 ## Video dự phòng
 
 <!-- Link video quay nhịp 2 và nhịp 3 (Drive/YouTube không công khai...). Quay ≤ 6 phút bằng lệnh ở trên, rồi dán link https vào dòng dưới. -->
-_(điền)_ link video
+https://drive.google.com/file/d/1tNHeRnTMq6rzLhGLeHSB_D19xBWK7WEf/view?usp=drive_link
